@@ -31,7 +31,7 @@
 	<select id="getAllBooks" resultMap="BookWithPublisherResult">
 		SELECT
 			b.id, b.title, b.author,
-			p.id, as publisher_id, p.name as publisher_name
+			p.id as publisher_id, p.name as publisher_name
 			FROM books b
 			INNER JOIN publishers p ON b.publisher_id = p.id
 			ORDER BY b.id
